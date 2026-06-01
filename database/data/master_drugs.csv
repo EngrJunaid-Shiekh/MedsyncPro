@@ -1,0 +1,463 @@
+name,brand,category,strength,form,price,sku,supplier,conversion,unit
+"ABNIL Capsule 120MG",Orlistat,Anti-obesity,120MG,Capsule,1644.15,55113,"AGP Limited",30,Box
+"ABNIL Capsule 120MG",Orlistat,Anti-obesity,120MG,Capsule,1131.22,55113,"AGP Limited",20,Box
+"Diabnil 1mg Tablet",Glimepiride,Antidiabetics,1mg,Tablet,141.11,42718,"Jinnah Pharmaceuticals (Pvt.) Ltd.",20,Box
+"Diabnil 2mg Tablet",Glimepiride,Antidiabetics,2mg,Tablet,258.78,42719,"Jinnah Pharmaceuticals (Pvt.) Ltd.",20,Box
+"Diabnil 3mg Tablet",Glimepiride,Antidiabetics,3mg,Tablet,423.32,42720,"Jinnah Pharmaceuticals (Pvt.) Ltd.",20,Box
+"Diabnil 4mg Tablet",Glimepiride,Antidiabetics,4mg,Tablet,564.43,42721,"Jinnah Pharmaceuticals (Pvt.) Ltd.",20,Box
+"Amclav Drops 62.5mg/ml","Amoxicillin Clavulanic Acid",Antibiotics,62.5mg,Drops,156.90,70732,"Getz Pharma (Pvt.) Limited",20,Box
+"Amclav Drops 62.5mg/ml","Amoxicillin Clavulanic Acid",Antibiotics,62.5mg,Drops,82.58,70732,"Getz Pharma (Pvt.) Limited",10,Box
+"Amclav DS Suspension 312.50 mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,"312.50 mg",Suspension,150.01,70730,"Getz Pharma (Pvt.) Limited",60,Box
+"Amclav Plus Suspension 457mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,457mg,Suspension,195.43,70731,"Getz Pharma (Pvt.) Limited",70,Box
+"Amclav Plus Suspension 457mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,457mg,Suspension,103.22,70731,"Getz Pharma (Pvt.) Limited",35,Box
+"Amclav Plus Suspension 457mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,457mg,Suspension,371.59,70731,"Getz Pharma (Pvt.) Limited",140,Box
+"Amclav Suspension 156.25mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,156.25mg,Suspension,144.90,70729,"Getz Pharma (Pvt.) Limited",90,Box
+"Amclav Suspension 156.25mg/5ml","Amoxicillin Clavulanic Acid",Antibiotics,156.25mg,Suspension,96.34,70729,"Getz Pharma (Pvt.) Limited",60,Box
+"Amclav Tablet 1gm","Amoxicillin Clavulanic Acid",Antibiotics,1g,Tablet,245.32,70727,"Getz Pharma (Pvt.) Limited",6,Box
+"Amclav Tablet 375mg","Amoxicillin Clavulanic Acid",Antibiotics,375mg,Tablet,112.85,70725,"Getz Pharma (Pvt.) Limited",6,Box
+"Amclav Tablet 625mg","Amoxicillin Clavulanic Acid",Antibiotics,625mg,Tablet,165.15,70726,"Getz Pharma (Pvt.) Limited",6,Box
+"Amodip Tablet 10mg",Amlodipine,Antihypertensives,10mg,Tablet,359.10,20865,"Mass Pharma ( Pvt.) Ltd.",20,Box
+"Amodip Tablet 10mg",Amlodipine,Antihypertensives,10mg,Tablet,538.21,20865,"Mass Pharma ( Pvt.) Ltd.",30,Box
+"Amodip Tablet 2.5mg",Amlodipine,Antihypertensives,2.5mg,Tablet,115.94,21360,"Mass Pharma ( Pvt.) Ltd.",20,Box
+"Amodip Tablet 5mg",Amlodipine,Antihypertensives,5mg,Tablet,183.59,20864,"Mass Pharma ( Pvt.) Ltd.",20,Box
+"Amodip Tablet 5mg",Amlodipine,Antihypertensives,5mg,Tablet,274.99,20864,"Mass Pharma ( Pvt.) Ltd.",30,Box
+"Amodip Plus Tablet","Amlodipine + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,149.22,60302,"Mass Pharma ( Pvt.) Ltd.",20,Box
+"Amodip V-Plus Tablet","amlodipine + Valsartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,185.97,93539,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amodip V-Plus Tablet","amlodipine + Valsartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,188.03,93540,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amodip-V Plus Tablet","amlodipine + Valsartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,171.50,94602,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amodip-V Tablet 10/160mg","amlodipine + Valsartan",Antihypertensives,160mg,Tablet,522.52,76871,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amodip-V Tablet 5/160mg","amlodipine + Valsartan",Antihypertensives,160mg,Tablet,445.30,76870,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amodip-V Tablet 5/80mg","amlodipine + Valsartan",Antihypertensives,80mg,Tablet,311.46,76869,"Mass Pharma ( Pvt.) Ltd.",14,Box
+"Amorin Tablet 50mg",Azathioprine,"General Medicine",50mg,Tablet,1096.95,26130,"Mass Pharma ( Pvt.) Ltd.",100,Box
+"Amorin Tablet 50mg",Azathioprine,"General Medicine",50mg,Tablet,120.49,26130,"Mass Pharma ( Pvt.) Ltd.",10,Box
+"Ansaid SR Capsule",Flurbiprofen,"General Medicine",Standard,Capsule,429.54,76744,"Pfizer Pakistan Limited",30,Box
+"Aprovel Tablet 150mg",Irbesartan,"General Medicine",150mg,Tablet,1741.91,43093,"Sanofi-aventis Pakistan limited",28,Box
+"Aprovel Tablet 300mg",Irbesartan,"General Medicine",300mg,Tablet,3110.54,43094,"Sanofi-aventis Pakistan limited",28,Box
+"Co-Aprovel Tablet 150/12.5mg","Irbesartan + Hydrochlorothiazide",Antihypertensives,12.5mg,Tablet,1718.17,43095,"Sanofi-aventis Pakistan limited",28,Box
+"Co-Aprovel Tablet 300/12.5mg","Irbesartan + Hydrochlorothiazide",Antihypertensives,12.5mg,Tablet,3109.07,43096,"Sanofi-aventis Pakistan limited",28,Box
+"Co-Aprovel Tablet 300/25mg","Irbesartan + Hydrochlorothiazide",Antihypertensives,25mg,Tablet,3109.07,53883,"Sanofi-aventis Pakistan limited",28,Box
+"ARINAC FORTE Tablet","Ibuprofen + Pseudoephedrine","Analgesics / NSAIDs",Standard,Tablet,740.00,22352,"Abbott Laboratories (Pakistan) Limited",10,Box
+"ARINAC Tablet","Ibuprofen + Pseudoephedrine","Analgesics / NSAIDs",Standard,Tablet,357.28,18387,"Abbott Laboratories (Pakistan) Limited",100,Box
+"ARINAC Suspension","Ibuprofen + Pseudoephedrine","Analgesics / NSAIDs",Standard,Suspension,58.96,22353,"Abbott Laboratories (Pakistan) Limited",90,Box
+"ARINAC Suspension","Ibuprofen + Pseudoephedrine","Analgesics / NSAIDs",Standard,Suspension,82.00,22353,"Abbott Laboratories (Pakistan) Limited",120,Box
+"Varinac Forte Tablet","Ibuprofen Pseudoephedrine","Analgesics / NSAIDs",Standard,Tablet,332.27,59406,"Genome Pharmaceuticals (Pvt.) Ltd,",10,Box
+"ARTIFEN 50MG Tablet",Diclofenac,"Analgesics / NSAIDs",50MG,Tablet,536.13,9276,"Abbott Laboratories (Pakistan) Limited",100,Box
+"ARTIFEN Injection",Diclofenac,"Analgesics / NSAIDs",Standard,Injection,192.76,17278,"Abbott Laboratories (Pakistan) Limited",5,Box
+"ASCARD PLUS Tablet","Aspirin + Clopidogrel","Analgesics / NSAIDs",Standard,Tablet,184.75,53363,"ATCO Laboratories Ltd.",10,Box
+"ASCARD 150 Tablet",Aspirin,"Analgesics / NSAIDs",Standard,Tablet,69.24,22322,"ATCO Laboratories Ltd.",30,Box
+"ASCARD 300 Tablet","Acetylsalicylic Acid","General Medicine",Standard,Tablet,78.49,16601,"ATCO Laboratories Ltd.",30,Box
+"ASCARD 75 Tablet","Acetylsalicylic Acid","General Medicine",Standard,Tablet,57.70,16600,"ATCO Laboratories Ltd.",30,Box
+"Wascorel -S 75mg/75 Tablet (Clopidogrel + Aspirin)","Clopidogrel Aspirin","Analgesics / NSAIDs",75mg,Tablet,196.74,85782,"Wimits Pharmaceuticals Pvt. Ltd",10,Box
+"ASPIRIN Tablet",Aspirin,"Analgesics / NSAIDs",Standard,Tablet,28.22,6387,"Wilshire Laboratories (Pvt) Ltd.",1000,Box
+"Atarax Syrup 10mg","Hydroxyzine Dihydrochloride","General Medicine",10mg,Syrup,32.17,15027,"GlaxoSmithKline Pakistan Ltd.",110,Box
+"Atarax Tablet 10mg","Hydroxyzine Dihydrochloride","General Medicine",10mg,Tablet,47.03,7591,"GlaxoSmithKline Pakistan Ltd.",50,Box
+"Atarax Tablet 25mg","Hydroxyzine Dihydrochloride","General Medicine",25mg,Tablet,94.06,83965,"GlaxoSmithKline Pakistan Ltd.",50,Box
+"Augmentin IV 1.2g","Amoxycillin Clavulanic Acid",Antibiotics,1.2g,Medicine,249.63,11523,"GlaxoSmithKline Pakistan Ltd.",1,Box
+"Augmentin IV 600mg","Amoxycillin Clavulanic Acid",Antibiotics,600mg,Medicine,140.51,10338,"GlaxoSmithKline Pakistan Ltd.",1,Box
+"Augmentin Syrup 156.25mg","Amoxycillin Clavulanic Acid",Antibiotics,156.25mg,Syrup,130.50,9264,"GlaxoSmithKline Pakistan Ltd.",75,Box
+"Augmentin Syrup 156.25mg","Amoxycillin Clavulanic Acid",Antibiotics,156.25mg,Syrup,169.06,9264,"GlaxoSmithKline Pakistan Ltd.",90,Box
+"Augmentin Syrup 156.25mg","Amoxycillin Clavulanic Acid",Antibiotics,156.25mg,Syrup,131.20,9264,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Augmentin Syrup 312.5mg","Amoxycillin Clavulanic Acid",Antibiotics,312.5mg,Syrup,201.37,18360,"GlaxoSmithKline Pakistan Ltd.",75,Box
+"Augmentin Syrup 312.5mg","Amoxycillin Clavulanic Acid",Antibiotics,312.5mg,Syrup,274.99,18360,"GlaxoSmithKline Pakistan Ltd.",90,Box
+"Augmentin Syrup 312.5mg","Amoxycillin Clavulanic Acid",Antibiotics,312.5mg,Syrup,208.24,18360,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Augmentin Tablet 625mg","Amoxycillin Clavulanic Acid",Antibiotics,625mg,Tablet,452.24,17297,"GlaxoSmithKline Pakistan Ltd.",15,Box
+"Augmentin Tablet 625mg","Amoxycillin Clavulanic Acid",Antibiotics,625mg,Tablet,307.12,17297,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Augmentin Tablet 625mg","Amoxycillin Clavulanic Acid",Antibiotics,625mg,Tablet,201.10,17297,"GlaxoSmithKline Pakistan Ltd.",6,Box
+"Augmentin Drops","Amoxycillin Clavulanic Acid",Antibiotics,Standard,Drops,,52208,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Augmentin Syrup 457mg/5ml","Amoxycillin + Clavulanic Acid",Antibiotics,457mg,Syrup,,70662,"GlaxoSmithKline Pakistan Ltd.",35,Box
+"Augmentin Syrup 457mg/5ml","Amoxycillin + Clavulanic Acid",Antibiotics,457mg,Syrup,,70662,"GlaxoSmithKline Pakistan Ltd.",70,Box
+"Augmentin Tablet 1g","Amoxycillin Clavulanic Acid",Antibiotics,1g,Tablet,,22244,"GlaxoSmithKline Pakistan Ltd.",6,Box
+"Augmentin Tablet 1g","Amoxycillin Clavulanic Acid",Antibiotics,1g,Tablet,,22244,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Augmentin Tablet 375mg","Amoxycillin Clavulanic Acid",Antibiotics,375mg,Tablet,,6747,"GlaxoSmithKline Pakistan Ltd.",15,Box
+"Augmentin Tablet 375mg","Amoxycillin Clavulanic Acid",Antibiotics,375mg,Tablet,,6747,"GlaxoSmithKline Pakistan Ltd.",6,Box
+"Ribavil Tablet 400mg",Ribavirin,Antivirals,400mg,Tablet,123.86,48597,"Genix Pharma (Private) Limited",10,Box
+"Ribavil Tablet 600mg",Ribavirin,Antivirals,600mg,Tablet,165.15,48598,"Genix Pharma (Private) Limited",10,Box
+"Avil Tablet",Pheneramine,"General Medicine",Standard,Tablet,218.33,224,"Sanofi-aventis Pakistan limited",250,Box
+"Avil Tablet",Pheniramine,"General Medicine",Standard,Tablet,89.56,225,"Sanofi-aventis Pakistan limited",100,Box
+"Avil Injection",Pheniramine,"General Medicine",Standard,Injection,301.16,226,"Sanofi-aventis Pakistan limited",50,Box
+"Avil Syrup",Pheniramine,"General Medicine",Standard,Syrup,41.67,5323,"Sanofi-aventis Pakistan limited",60,Box
+"Avil Syrup",Pheniramine,"General Medicine",Standard,Syrup,62.70,5323,"Sanofi-aventis Pakistan limited",90,Box
+"Avil Retard Tablet",Pheneramine,"General Medicine",Standard,Tablet,255.56,227,"Sanofi-aventis Pakistan limited",100,Box
+"Navilox 400mg Tab","Moxifloxacin =",Antibiotics,400mg,Medicine,631.36,85166,"Genetics Pharmaceuticals (Pvt.) Ltd.",5,Box
+"Rexavil Injection",Pheniramine,"General Medicine",Standard,Injection,161.50,11399,"S.J & G Fazul Ellahie (Pvt) Limited",50,Box
+"Rexavil Injection",Pheniramine,"General Medicine",Standard,Injection,318.74,11399,"S.J & G Fazul Ellahie (Pvt) Limited",100,Box
+"Glitavil Plus Tablets","Vildagliptin Metformin",Antidiabetics,Standard,Tablet,2042.61,77122,"McOlson Research Laboratories (Pvt.) Ltd.",28,Box
+"Glitavil Tablets",Vildagliptin,Antidiabetics,Standard,Tablet,439.00,77195,"McOlson Research Laboratories (Pvt.) Ltd.",10,Box
+"Azomax 200 mg Susp",Azithromycin,Antibiotics,"200 mg",Medicine,311.25,22201,"Novartis Pharma (Pakistan) Limited",15,Box
+"Azomax 200 mg Susp",Azithromycin,Antibiotics,"200 mg",Medicine,478.86,22201,"Novartis Pharma (Pakistan) Limited",25,Box
+"Azomax 250 mg Cap",Azithromycin,Antibiotics,"250 mg",Medicine,462.89,22200,"Novartis Pharma (Pakistan) Limited",10,Box
+"Azomax 250 mg Cap",Azithromycin,Antibiotics,"250 mg",Medicine,555.47,22200,"Novartis Pharma (Pakistan) Limited",12,Box
+"Azomax 500 mg Tab",Azithromycin,Antibiotics,"500 mg",Medicine,383.70,45415,"Novartis Pharma (Pakistan) Limited",6,Box
+"Betnesol Drops","Betamethasone W + V","General Medicine",Standard,Drops,48.27,91139,"GlaxoSmithKline Pakistan Ltd.",7,Box
+"Betnesol eye Ointment","Betamethasone W + W","General Medicine",Standard,Ointment,29.20,249,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Betnesol N Drops","Betamethasone W + V + Neomycin Sulphate W","General Medicine",Standard,Drops,48.27,91140,"GlaxoSmithKline Pakistan Ltd.",7,Box
+"Betnesol N eye Ointment","Betamethasone W + V + Neomycin Sulphate W","General Medicine",Standard,Ointment,27.95,251,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Betnesol Tablet",Betamethasone,"General Medicine",Standard,Tablet,37.35,262,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnesol Tablet",Betamethasone,"General Medicine",Standard,Tablet,179.24,262,"GlaxoSmithKline Pakistan Ltd.",100,Box
+"Betnesol Injection","Betamethasone + Ml","General Medicine",Standard,Injection,93.40,89269,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Betnovate Cream","Betamethasone Valerate W + W","General Medicine",Standard,Cream,21.54,256,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Betnovate Cream","Betamethasone Valerate W + W","General Medicine",Standard,Cream,41.86,256,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Betnovate Cream","Betamethasone Valerate W + W","General Medicine",Standard,Cream,104.86,256,"GlaxoSmithKline Pakistan Ltd.",30,Box
+"Betnovate Ointment","Betamethasone Valerate W + W","General Medicine",Standard,Ointment,21.54,257,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Betnovate Ointment","Betamethasone Valerate W + W","General Medicine",Standard,Ointment,41.86,257,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Betnovate Ointment","Betamethasone Valerate W + W","General Medicine",Standard,Ointment,104.86,257,"GlaxoSmithKline Pakistan Ltd.",30,Box
+"Betnovate N lotion","Betamethasone Valerate W + V + Neomycin Sulphate W","General Medicine",Standard,Medicine,69.25,252,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnovate N lotion","Betamethasone Valerate W + V + Neomycin Sulphate W","General Medicine",Standard,Medicine,198.17,252,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Betnovate N Ointment","Betamethasone Valerare W + W + Neomycin Sulphate W","General Medicine",Standard,Ointment,46.52,255,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Betnovate N Ointment","Betamethasone Valerare W + W + Neomycin Sulphate W","General Medicine",Standard,Ointment,118.80,255,"GlaxoSmithKline Pakistan Ltd.",30,Box
+"Betnovate lotion","Betamethasone Valerate W + V","General Medicine",Standard,Medicine,75.63,253,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnovate lotion","Betamethasone Valerate W + V","General Medicine",Standard,Medicine,216.18,253,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Betnovate N Cream","Betamethasone Valerate W + W + Neomycin Sulphate W","General Medicine",Standard,Cream,46.52,254,"GlaxoSmithKline Pakistan Ltd.",10,Box
+"Betnovate N Cream","Betamethasone Valerate W + W + Neomycin Sulphate W","General Medicine",Standard,Cream,62.36,254,"GlaxoSmithKline Pakistan Ltd.",15,Box
+"Betnovate N Cream","Betamethasone Valerate W + W + Neomycin Sulphate W","General Medicine",Standard,Cream,118.80,254,"GlaxoSmithKline Pakistan Ltd.",30,Box
+"Betnovate N Cream","Betamethasone Valerate W + W + Neomycin Sulphate W","General Medicine",Standard,Cream,79.19,254,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnovate Cream","Betamethasone Valerate W + W","General Medicine",Standard,Cream,72.03,256,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnovate Ointment","Betamethasone Valerate W + W","General Medicine",Standard,Ointment,72.03,257,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Betnovate N Ointment","Betamethasone Valerare W + W + Neomycin Sulphate W","General Medicine",Standard,Ointment,48.10,255,"GlaxoSmithKline Pakistan Ltd.",15,Box
+"Betnovate N Ointment","Betamethasone Valerare W + W + Neomycin Sulphate W","General Medicine",Standard,Ointment,79.19,255,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Britanyl Syrup","Terbutaline Sulphate","General Medicine",Standard,Syrup,48.38,44255,"Barrett Hodgson Pakistan (Pvt) Ltd.",60,Box
+"Britanyl Injection","Terbutaline Sulphate","General Medicine",Standard,Injection,87.63,44256,"Barrett Hodgson Pakistan (Pvt) Ltd.",5,Box
+"Britanyl 2.5mg Tablet","Terbutaline Sulphate","General Medicine",2.5mg,Tablet,207.71,44254,"Barrett Hodgson Pakistan (Pvt) Ltd.",100,Box
+"BRUFEN Tablet 600MG",Ibuprofen,"Analgesics / NSAIDs",600MG,Tablet,170.03,7850,"Abbott Laboratories (Pakistan) Limited",36,Box
+"BRUFEN RETARD Tablet 800MG",Ibuprofen,"Analgesics / NSAIDs",800MG,Tablet,169.35,18388,"Abbott Laboratories (Pakistan) Limited",2,Box
+"BRUFEN Cream","Ibuprofen M","Analgesics / NSAIDs",Standard,Cream,78.48,12447,"Abbott Laboratories (Pakistan) Limited",30,Box
+"BRUFEN DS Suspension","Ibuprofen In An Orange Flavored Syrup Base","Analgesics / NSAIDs",Standard,Suspension,90.00,70851,"Abbott Laboratories (Pakistan) Limited",120,Box
+"BRUFEN DS Suspension","Ibuprofen In An Orange Flavored Syrup Base","Analgesics / NSAIDs",Standard,Suspension,82.57,70851,"Abbott Laboratories (Pakistan) Limited",90,Box
+"BRUFEN DS Suspension","Ibuprofen In An Orange Flavored Syrup Base","Analgesics / NSAIDs",Standard,Suspension,47.87,70851,"Abbott Laboratories (Pakistan) Limited",60,Box
+"BRUFEN PLUS Tablet","Ibuprofen + Codeine","Analgesics / NSAIDs",Standard,Tablet,141.69,44415,"Abbott Laboratories (Pakistan) Limited",20,Box
+"BRUFEN Tablet 200MG",Ibuprofen,"Analgesics / NSAIDs",200MG,Tablet,276.00,72,"Abbott Laboratories (Pakistan) Limited",100,Box
+"BRUFEN Tablet 400MG",Ibuprofen,"Analgesics / NSAIDs",400MG,Tablet,632.00,1541,"Abbott Laboratories (Pakistan) Limited",250,Box
+"BRUFEN Suspension","Ibuprofen In An Orange Flavored Syrup Base","Analgesics / NSAIDs",Standard,Suspension,48.88,4595,"Abbott Laboratories (Pakistan) Limited",90,Box
+"BRUFEN Suspension","Ibuprofen In An Orange Flavored Syrup Base","Analgesics / NSAIDs",Standard,Suspension,75.00,4595,"Abbott Laboratories (Pakistan) Limited",120,Box
+"Medibrufen 400mg Tablet",Ibuprofen,"Analgesics / NSAIDs",400mg,Tablet,572.72,61940,"MEDIATE PHARMACEUTICALS(Pvt.) Ltd.",250,Box
+"Medibrufen 200mg Tablet",Ibuprofen,"Analgesics / NSAIDs",200mg,Tablet,276.00,61941,"MEDIATE PHARMACEUTICALS(Pvt.) Ltd.",100,Box
+"Medibrufen suspension",Ibuprofen,"Analgesics / NSAIDs",Standard,suspension,22.15,61947,"MEDIATE PHARMACEUTICALS(Pvt.) Ltd.",90,Box
+"CaC-1000 Plus Effervesent Tablet Cola Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,343.35,89120,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"CaC-1000 Plus Effervesent Tablet Cola Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,180.71,89120,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"CaC-1000 Plus Effervesent Tablet Lemon Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,343.35,89122,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"CaC-1000 Plus Effervesent Tablet Lemon Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,180.71,89122,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"CaC-1000 Plus Effervesent Tablet Mango Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,343.35,84750,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"CaC-1000 Plus Effervesent Tablet Mango Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,180.71,84750,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"CaC-1000 Plus Effervesent Tablet Orange Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,343.35,89121,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"CaC-1000 Plus Effervesent Tablet Orange Flv","Lactate Gluconate + Carbonate","General Medicine",Standard,Tablet,180.71,89121,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"CaC-1000 Effervesent Tablet","Lactate Gluconate + Carbonate + Vitamin-c","Vitamins / Supplements",Standard,Tablet,48.88,84642,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",5,Box
+"CaC-1000 Effervesent Tablet","Lactate Gluconate + Carbonate + Vitamin-c","Vitamins / Supplements",Standard,Tablet,82.83,84642,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"CaC-1000 Effervesent Tablet","Lactate Gluconate + Carbonate + Vitamin-c","Vitamins / Supplements",Standard,Tablet,156.15,84642,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"CaC-1000 Effervesent Tablet","Lactate Gluconate + Carbonate + Vitamin-c","Vitamins / Supplements",Standard,Tablet,228.12,84642,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",30,Box
+"Cal-Dee Injection 5mg/ml (Cholecalciferol)",Cholecalciferol,"General Medicine",5mg,Injection,155.38,77219,"Wimits Pharmaceuticals Pvt. Ltd",1,Box
+"Facal-D 0.5mcg Tablet",Alfacalcidol,"General Medicine",0.5mcg,Tablet,222.18,55961,"Amarant Pharmaceuticals Private Limited",10,Box
+"Facal-D 1mcg Tablet",Alfacalcidol,"General Medicine",1mcg,Tablet,290.43,86820,"Amarant Pharmaceuticals Private Limited",10,Box
+"Diamicron MR",Gliclazide,Antidiabetics,Standard,Medicine,306.93,26977,"Servier Research and Pharmaceuticals [Pakistan](Pvt.)Ltd",20,Box
+"Diamicron MR 60",Gliclazide,Antidiabetics,Standard,Medicine,440.86,59974,"Servier Research and Pharmaceuticals [Pakistan](Pvt.)Ltd",20,Box
+"DISPRIN Tablet","Acetyl Salicylic Acid","General Medicine",Standard,Tablet,188.91,152,"Reckitt Benckiser Pakistan Limited",100,Box
+"DISPRIN Tablet","Acetyl Salicylic Acid","General Medicine",Standard,Tablet,1133.85,152,"Reckitt Benckiser Pakistan Limited",600,Box
+"DISPRIN CV Tablet",Aspirin,"Analgesics / NSAIDs",Standard,Tablet,48.08,14828,"Reckitt Benckiser Pakistan Limited",30,Box
+"Mecotec Injection 500mcg",Mecobalamine,"General Medicine",500mcg,Injection,672.07,39144,"Pharmatec Pakistan (Pvt) Ltd.,",10,Box
+"Mecotec 500mcg Tablet",Mecobalamin,"General Medicine",500mcg,Tablet,837.17,33636,"Pharmatec Pakistan (Pvt) Ltd.,",100,Box
+"Mecotec 500mcg Tablet",Mecobalamin,"General Medicine",500mcg,Tablet,251.30,33636,"Pharmatec Pakistan (Pvt) Ltd.,",30,Box
+"Phenobarbitone Tablet 30mg",Phenobarbitone,"General Medicine",30mg,Tablet,60.47,4434,"Ethical Laboratories (Pvt) Ltd",100,Box
+"Phenofoz Tablet 30mg",Phenobarbitone,"General Medicine",30mg,Tablet,18.98,89749,"Fozan Pharmaceutical Industries (Pvt.) Ltd.",30,Box
+"Genoxen Tablet 500mg",Naproxen,"Analgesics / NSAIDs",500mg,Tablet,211.81,37533,"Genix Pharma (Private) Limited",2,Box
+"Genovax Tablet 10mg",Atorvastatin,"Statins (Cholesterol)",10mg,Tablet,353.71,37531,"Genix Pharma (Private) Limited",10,Box
+"Genovax Tablet 20mg",Atorvastatin,"Statins (Cholesterol)",20mg,Tablet,517.83,37537,"Genix Pharma (Private) Limited",10,Box
+"Genovax Tablet 40mg",Atorvastatin,"Statins (Cholesterol)",40mg,Tablet,459.82,42242,"Genix Pharma (Private) Limited",10,Box
+"Genovax Tablet 80mg",Atorvastatin,"Statins (Cholesterol)",80mg,Tablet,847.40,55855,"Genix Pharma (Private) Limited",10,Box
+"Genovax-E 10/10mg Tablet","Atorvastatin + Ezetimibe","Statins (Cholesterol)",10mg,Tablet,292.21,57713,"Genix Pharma (Private) Limited",10,Box
+"GENOM Injection 80mg",Gentamicin,"General Medicine",80mg,Injection,334.68,18385,"Geofman Pharmaceuticals",20,Box
+"FENOFEX Tablet 120mg",Fexofenadine,Antihistamines,120mg,Tablet,157.51,42133,"Geofman Pharmaceuticals",10,Box
+"FENOFEX Tablet 180mg",Fexofenadine,Antihistamines,180mg,Tablet,203.68,42134,"Geofman Pharmaceuticals",10,Box
+"FENOFEX Tablet 60mg",Fexofenadine,Antihistamines,60mg,Tablet,74.68,42132,"Geofman Pharmaceuticals",10,Box
+"GENOM Injection 40mg",Gentamicin,"General Medicine",40mg,Injection,44.81,29418,"Geofman Pharmaceuticals",3,Box
+"Protole Injection 40mg (Powder for Solution for intravenous Injection)","Omeprazole Eqto Omeprazole",Gastrointestinal,40mg,Injection,398.75,87348,"Global Pharmaceuticals (Pvt.) Ltd.",1,Box
+"Renorm Tablet 10mg","Atorvastatin Atorvastatin","Statins (Cholesterol)",10mg,Tablet,344.06,35967,"Global Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Renorm Tablet 20mg","Atorvastatin Atorvastatin","Statins (Cholesterol)",20mg,Tablet,503.70,35968,"Global Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Esmazole Injection 40mg/vial (Powder for Solution for intravenous Injection)","Esomeprazole Eqto Esomeprazole",Gastrointestinal,40mg,Injection,352.77,87349,"Global Pharmaceuticals (Pvt.) Ltd.",1,Box
+"Renocept Tablet 500mg","Mycophenolate Mofetil","General Medicine",500mg,Tablet,1292.67,89631,"Global Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Renocept Tablet 500mg","Mycophenolate Mofetil","General Medicine",500mg,Tablet,2585.35,89631,"Global Pharmaceuticals (Pvt.) Ltd.",20,Box
+"Renocept Tablet 500mg","Mycophenolate Mofetil","General Medicine",500mg,Tablet,6463.37,89631,"Global Pharmaceuticals (Pvt.) Ltd.",50,Box
+"PENORIT 10mg+0.02mg Tablet","Norethisterone + Ethinyloestradiol","General Medicine",10mg,Tablet,182.51,7467,"SAMI Pharmaceuticals (Pvt.) Limited",20,Box
+"RENOVA 320mg Tablet",Gemifloxacin,"General Medicine",320mg,Tablet,1555.28,70788,"SAMI Pharmaceuticals (Pvt.) Limited",7,Box
+"Tenova 300 mg Tablet",Tenofovir,"General Medicine","300 mg",Tablet,4748.15,61917,"Pharmevo (Pvt.) Ltd.",3,Box
+"Teno-Alf 25mg Tablet","Tenofovir Alafenamide","General Medicine",25mg,Tablet,995.50,97082,"Scilife Pharma Private Limited",10,Box
+"Teno-Alf 25mg Tablet","Tenofovir Alafenamide","General Medicine",25mg,Tablet,2985.40,97082,"Scilife Pharma Private Limited",30,Box
+"Tenosaf-B 300mg Tablet","Tenofovir Disoproxil Tenofovir Disoproxil","General Medicine",300mg,Tablet,4463.43,90358,"Saffron Pharmaceuticals (Pvt.) Ltd.,",30,Box
+"Xenocit Syrup","Levocetirizine 2hcl",Antihistamines,Standard,Syrup,48.37,89442,"Saffron Pharmaceuticals (Pvt.) Ltd.,",60,Box
+"Xenocit Syrup","Levocetirizine 2hcl",Antihistamines,Standard,Syrup,91.76,89442,"Saffron Pharmaceuticals (Pvt.) Ltd.,",120,Box
+"Xenocit 5mg Tablet","Levocetirizine 2hcl",Antihistamines,5mg,Tablet,76.01,89961,"Saffron Pharmaceuticals (Pvt.) Ltd.,",10,Box
+"Xenocit 5mg Tablet","Levocetirizine 2hcl",Antihistamines,5mg,Tablet,149.26,89961,"Saffron Pharmaceuticals (Pvt.) Ltd.,",20,Box
+"Fenogal 200mg Capsule",Fenofibrate,"General Medicine",200mg,Capsule,121.46,24095,"The Searle Company Limited",10,Box
+"Tenorains 300mg Tablet","Tenovofir Disproxil","General Medicine",300mg,Tablet,4463.43,98328,"Searl IV Solution (Pvt.) Ltd.,",30,Box
+"Macsol N/3 Intravenous","Dextrosem Chloridem Water For Injection Qs To mac + Rains Specs","General Medicine",Standard,Medicine,55.05,64834,"Searl IV Solution (Pvt.) Ltd.,",1000,Box
+"Macsol N/3 Intravenous","Dextrosem Chloridem Water For Injection Qs To mac + Rains Specs","General Medicine",Standard,Medicine,45.42,64834,"Searl IV Solution (Pvt.) Ltd.,",500,Box
+"Tenozide Tablet","Lisinopril Lisinopril Hydrochlorothiazide",Antihypertensives,Standard,Tablet,341.08,27929,"Pharmatec Pakistan (Pvt) Ltd.,",14,Box
+"Glurenor Tablet",Gemifloxacin,"General Medicine",Standard,Tablet,296.25,22375,"Pharmatec Pakistan (Pvt) Ltd.,",20,Box
+"Tenormin Tablet 25mg",Atenolol,Antihypertensives,25mg,Tablet,,15623,"ICI Pakistan Limited",14,Box
+"Tenoret-50 Tablet","atenolol + Chlorthalidone",Antihypertensives,Standard,Tablet,,9562,"ICI Pakistan Limited",14,Box
+"Tenormin Tablet 100mg",Atenolol,Antihypertensives,100mg,Tablet,184.64,4396,"ICI Pakistan Limited",14,Box
+"Tenormin Tablet 50mg",Atenolol,Antihypertensives,50mg,Tablet,120.97,7167,"ICI Pakistan Limited",14,Box
+"Caspro 2mg / ml Intravenous Infusion",Ciprofloxacin,Antibiotics,2mg,Infusion,123.05,97713,"Iqra Pharmaceuticals",100,Box
+"Lebact 5mg/ml Intravenous Infusion",Levofloxacin,Antibiotics,5mg,Infusion,307.09,97714,"Iqra Pharmaceuticals",100,Box
+"Q-Mol 10mg/ml Intravenous Infusion",Paracetamol,"Analgesics / NSAIDs",10mg,Infusion,98.44,97715,"Iqra Pharmaceuticals",100,Box
+"Alenor Syrup",Desloratadine,Antihistamines,Standard,Syrup,121.46,67052,"Macter International Limited",120,Box
+"Alenor Reditab Tablet",Desloratadine,Antihistamines,Standard,Tablet,88.87,67053,"Macter International Limited",10,Box
+"ENTAMIZOLE DS Tablet","Diloxanide + Metronidazole","General Medicine",Standard,Tablet,107.00,8162,"Abbott Laboratories (Pakistan) Limited",15,Box
+"Eskem Capsule",Esomeprazole,Gastrointestinal,Standard,Capsule,230.83,44309,"High-Q Pharmaceuticals",14,Box
+"Eskem Capsule",Esomeprazole,Gastrointestinal,Standard,Capsule,438.59,44310,"High-Q Pharmaceuticals",14,Box
+"Eskem Injection",Esomeprazole,Gastrointestinal,Standard,Injection,365.26,92691,"High-Q Pharmaceuticals",1,Box
+"Esso-20mg Capsule","Delayed Relese Pellets Of Esomeprazole Magnesium Eqto Esomeprazole",Gastrointestinal,20mg,Capsule,235.23,32960,"Shaigan Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Esso-20mg Capsule","Delayed Relese Pellets Of Esomeprazole Magnesium Eqto Esomeprazole",Gastrointestinal,20mg,Capsule,176.78,32960,"Shaigan Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Esso-40mg Capsule","Delayed Relese Pellets Of Esomeprazole Magnesium Eqto Esomeprazole",Gastrointestinal,40mg,Capsule,447.07,32961,"Shaigan Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Esso-40mg Capsule","Delayed Relese Pellets Of Esomeprazole Magnesium Eqto Esomeprazole",Gastrointestinal,40mg,Capsule,336.04,32961,"Shaigan Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Esso-40 Injection I.V","Esomeprazole Esomeprazole",Gastrointestinal,Standard,Injection,438.31,54490,"Shaigan Pharmaceuticals (Pvt.) Ltd.",1,Box
+"Esso-20 Tablet","Esomeprazole Magnesium Esomeprazole",Gastrointestinal,Standard,Tablet,173.86,52624,"Shaigan Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Esso-40 Tablet","Esomeprazole Magnesium Esomeprazole",Gastrointestinal,Standard,Tablet,289.28,52625,"Shaigan Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Essocam 20mg Capsule","Esomeprazole Enteric Coated Pellets Esomeprazole",Gastrointestinal,20mg,Capsule,161.58,67028,"Le Mendoza Pharmaceutical (Pvt) Ltd.,",14,Box
+"Essocam 40mg Capsule","Esomeprazole Enteric Coated Pellets Esomeprazole",Gastrointestinal,40mg,Capsule,268.85,67029,"Le Mendoza Pharmaceutical (Pvt) Ltd.,",14,Box
+"Essofed 40mg Injection",Esomeprazole,Gastrointestinal,40mg,Injection,348.76,87030,"Fedro Pharmaceutical Lab (Pvt) Ltd.",1,Box
+"Essofed - 20 Capsule","Esomeprazole Magnesium Enteric Coated Pellets Esomeprazole",Gastrointestinal,Standard,Capsule,167.92,75511,"Fedro Pharmaceutical Lab (Pvt) Ltd.",2,Box
+"Essofed - 40 Capsule","Esomeprazole Magnesium Enteric Coated Pellets Esomeprazole",Gastrointestinal,Standard,Capsule,455.78,75512,"Fedro Pharmaceutical Lab (Pvt) Ltd.",2,Box
+"Clessol Tablet 40mg","Pantoprazole Sesquihydrate",Gastrointestinal,40mg,Tablet,325.88,95365,"Evolution Pharmaceuticals (Pvt.) Ltd.",2,Box
+"Clessol Tablet 40mg","Pantoprazole Sesquihydrate",Gastrointestinal,40mg,Tablet,325.88,95365,"Evolution Pharmaceuticals (Pvt.) Ltd.",2,Box
+"Essonor 20mg Capsules",Esomperazole,"General Medicine",20mg,Capsule,150.54,77990,"NORTECH PHARMACEUTICALS",2,Box
+"Essonor 40mg Capsules",Esomperazole,"General Medicine",40mg,Capsule,250.47,77991,"NORTECH PHARMACEUTICALS",2,Box
+"Capsule Essopel insta","Esomeprazole Magnesium Trihdrate Enteric Coated Pellets W + W Esomeprazole",Gastrointestinal,Standard,Capsule,279.39,62480,"Hoover Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Capsule Essopel insta","Esomeprazole Magnesium Trihdrate Enteric Coated Pellets W + W Esomeprazole",Gastrointestinal,Standard,Capsule,198.96,62480,"Hoover Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Capsule Essopel insta","Esomeprazole Magnesium Trihdrate Enteric Coated Pellets W + W Esomeprazole",Gastrointestinal,Standard,Capsule,167.92,62481,"Hoover Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Capsule Essopel insta","Esomeprazole Magnesium Trihdrate Enteric Coated Pellets W + W Esomeprazole",Gastrointestinal,Standard,Capsule,119.94,62481,"Hoover Pharmaceuticals (Pvt.) Ltd.",10,Box
+"Essopel insta 40mg Scahet","Enteric Coated Pellets Of Esomeprazole Magnesium Eq Esomeprazole",Gastrointestinal,40mg,Medicine,306.20,86357,"Hoover Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Essopel insta 20mg Scahet","Enteric Coated Pellets Of Esomeprazole Magnesium Eq Esomeprazole",Gastrointestinal,20mg,Medicine,183.44,86358,"Hoover Pharmaceuticals (Pvt.) Ltd.",14,Box
+"Fexet Oral Suspension 30mg/5ml",Fexofenadine,Antihistamines,30mg,Suspension,74.68,102863,"Getz Pharma (Pvt.) Limited",60,Box
+"Fexet Tablet 120mg",Fexofenadine,Antihistamines,120mg,Tablet,446.42,29435,"Getz Pharma (Pvt.) Limited",20,Box
+"Fexet Tablet 180mg",Fexofenadine,Antihistamines,180mg,Tablet,607.41,29436,"Getz Pharma (Pvt.) Limited",20,Box
+"Fexet Tablet 60mg",Fexofenadine,Antihistamines,60mg,Tablet,267.84,29434,"Getz Pharma (Pvt.) Limited",20,Box
+"Fexet-D Tablet 60mg + 120mg","Fexofenadine Pseudoephedrine",Antihistamines,60mg,Tablet,125.65,39099,"Getz Pharma (Pvt.) Limited",10,Box
+"Flagyl Infusion",Metronidazole,"General Medicine",Standard,Infusion,144.70,5102,"Sanofi-aventis Pakistan limited",100,Box
+"Flagyl Suspension",Metronidazole,"General Medicine",Standard,Suspension,95.05,1214,"Sanofi-aventis Pakistan limited",120,Box
+"Flagyl Suspension",Metronidazole,"General Medicine",Standard,Suspension,72.57,1214,"Sanofi-aventis Pakistan limited",90,Box
+"Flagyl Suspension",Metronidazole,"General Medicine",Standard,Suspension,48.38,1214,"Sanofi-aventis Pakistan limited",60,Box
+"Flagyl Tablet",Metronidazole,"General Medicine",Standard,Tablet,444.86,827,"Sanofi-aventis Pakistan limited",200,Box
+"Flagyl Tablet",Metronidazole,"General Medicine",Standard,Tablet,611.03,827,"Sanofi-aventis Pakistan limited",300,Box
+"Flagyl Plus Suspension","Benzoyl Metronidazole + Diloxanide","General Medicine",Standard,Suspension,52.92,64850,"Sanofi-aventis Pakistan limited",60,Box
+"Flagyl Plus Suspension","Benzoyl Metronidazole + Diloxanide","General Medicine",Standard,Suspension,78.63,64850,"Sanofi-aventis Pakistan limited",90,Box
+"Flagyl Plus Tablet","Benzoyl Metronidazole + Diloxanide","General Medicine",Standard,Tablet,107.98,55977,"Sanofi-aventis Pakistan limited",15,Box
+"Flagyl Tablet",Metronidazole,"General Medicine",Standard,Tablet,302.37,910,"Sanofi-aventis Pakistan limited",20,Box
+"Fortum Injection 1g",Ceftazidime,"General Medicine",1g,Injection,375.96,10077,"GlaxoSmithKline Pakistan Ltd.",1,Box
+"Fortum Injection 250mg",Ceftazidime,"General Medicine",250mg,Injection,131.57,15819,"GlaxoSmithKline Pakistan Ltd.",1,Box
+"Fortum Injection 500mg",Ceftazidime,"General Medicine",500mg,Injection,,10078,"GlaxoSmithKline Pakistan Ltd.",1,Box
+"Gaviscon Liquid","Alginate Bicarbonate","General Medicine",Standard,Medicine,91.38,16024,"Reckitt Benckiser Pakistan Limited",120,Box
+"Gaviscon Liquid","Alginate Bicarbonate","General Medicine",Standard,Medicine,185.33,16024,"Reckitt Benckiser Pakistan Limited",240,Box
+"Gaviscon Advance","Alginate Bicarbonate","General Medicine",Standard,Medicine,155.87,67066,"Reckitt Benckiser Pakistan Limited",120,Box
+"Getformin Tablet 1mg+500mg","Glimepiride Metformin",Antidiabetics,1mg,Tablet,219.15,44360,"Getz Pharma (Pvt.) Limited",30,Box
+"Getformin Tablet 2mg+500mg","Glimepiride Metformin",Antidiabetics,2mg,Tablet,360.87,44126,"Getz Pharma (Pvt.) Limited",30,Box
+"Indazole Capsule 20mg","Esomeprazole + Capsule",Gastrointestinal,20mg,Capsule,248.38,42375,"Indus Pharma (Pvt.) Ltd.",14,Box
+"Indazole Capsule 40mg","Esomeprazole + Capsule",Gastrointestinal,40mg,Capsule,471.91,42376,"Indus Pharma (Pvt.) Ltd.",14,Box
+"Indazole Injection 40mg IV",Esomeprazole,Gastrointestinal,40mg,Injection,295.19,95079,"Indus Pharma (Pvt.) Ltd.",1,Box
+"INDERAL Tablet 40mg",Propranolol,"General Medicine",40mg,Tablet,210.57,538,"ICI Pakistan Limited",50,Box
+"INDERAL Tablet 10mg",Propranolol,"General Medicine",10mg,Tablet,98.27,531,"ICI Pakistan Limited",50,Box
+"Lipiget EZ Tablet 10mg+10mg","Atorvastatin Ezetimibe","Statins (Cholesterol)",10mg,Tablet,730.51,53278,"Getz Pharma (Pvt.) Limited",1,Box
+"Lipiget EZ Tablet 20mg + 10mg","Atorvastatin Ezetimibe","Statins (Cholesterol)",20mg,Tablet,489.75,73714,"Getz Pharma (Pvt.) Limited",10,Box
+"Lipiget EZ Tablet 40mg + 10mg","Atorvastatin Ezetimibe","Statins (Cholesterol)",40mg,Tablet,698.61,73715,"Getz Pharma (Pvt.) Limited",10,Box
+"Lipiget Tablet 10mg",Atorvastatin,"Statins (Cholesterol)",10mg,Tablet,297.12,29956,"Getz Pharma (Pvt.) Limited",10,Box
+"Lipiget Tablet 10mg",Atorvastatin,"Statins (Cholesterol)",10mg,Tablet,820.62,29956,"Getz Pharma (Pvt.) Limited",30,Box
+"Lipiget Tablet 10mg",Atorvastatin,"Statins (Cholesterol)",10mg,Tablet,2228.41,29956,"Getz Pharma (Pvt.) Limited",100,Box
+"Lipiget Tablet 20mg",Atorvastatin,"Statins (Cholesterol)",20mg,Tablet,564.53,29957,"Getz Pharma (Pvt.) Limited",10,Box
+"Lipiget Tablet 20mg",Atorvastatin,"Statins (Cholesterol)",20mg,Tablet,1557.76,29957,"Getz Pharma (Pvt.) Limited",30,Box
+"Lipiget Tablet 20mg",Atorvastatin,"Statins (Cholesterol)",20mg,Tablet,3883.79,29957,"Getz Pharma (Pvt.) Limited",100,Box
+"Lipiget Tablet 40mg",Atorvastatin,"Statins (Cholesterol)",40mg,Tablet,1117.74,29958,"Getz Pharma (Pvt.) Limited",10,Box
+"Lipiget Tablet 40mg",Atorvastatin,"Statins (Cholesterol)",40mg,Tablet,3084.40,29958,"Getz Pharma (Pvt.) Limited",30,Box
+"Lipiget Tablet 40mg",Atorvastatin,"Statins (Cholesterol)",40mg,Tablet,8085.93,29958,"Getz Pharma (Pvt.) Limited",100,Box
+"MODLIP Tablet",Simvastatin,"Statins (Cholesterol)",Standard,Tablet,220.65,34401,"Wilshire Laboratories (Pvt) Ltd.",10,Box
+"MODLIP Tablet",Simvastatin,"Statins (Cholesterol)",Standard,Tablet,332.31,34402,"Wilshire Laboratories (Pvt) Ltd.",10,Box
+"MODLIP Tablet",Simvastatin,"Statins (Cholesterol)",Standard,Tablet,551.63,34403,"Wilshire Laboratories (Pvt) Ltd.",10,Box
+"Nexum Capsule 20mg","Enteric-coated Pellets Of Esomeprazole Magnesium Esomeprazole",Gastrointestinal,20mg,Capsule,248.37,33890,"Getz Pharma (Pvt.) Limited",14,Box
+"Nexum Capsule 40mg","Enteric-coated Pellets Of Esomeprazole Magnesium Esomeprazole",Gastrointestinal,40mg,Capsule,471.91,33891,"Getz Pharma (Pvt.) Limited",14,Box
+"Nexum IV 40mg","Esomeprazole Esomeprazole",Gastrointestinal,40mg,Medicine,438.31,50651,"Getz Pharma (Pvt.) Limited",1,Box
+"Nexum Tablet 20mg","Esomeprazole Magnesium Esomeprazole",Gastrointestinal,20mg,Tablet,244.87,32430,"Getz Pharma (Pvt.) Limited",14,Box
+"Nexum Tablet 40mg","Esomeprazole Magnesium Esomeprazole",Gastrointestinal,40mg,Tablet,465.26,32431,"Getz Pharma (Pvt.) Limited",14,Box
+"M-Nexum 550mg Tablet",Naproxen,"Analgesics / NSAIDs",550mg,Tablet,180.90,61943,"MEDIATE PHARMACEUTICALS(Pvt.) Ltd.",20,Box
+"Norvasc Tablet",Amlodipine,Antihypertensives,Standard,Tablet,274.28,11825,"Pfizer Pakistan Limited",20,Box
+"Norvasc Tablet",Amlodipine,Antihypertensives,Standard,Tablet,536.48,11826,"Pfizer Pakistan Limited",20,Box
+"Norvasc V 10mg/160mg Tablet","Amlodipine Valsartan",Antihypertensives,10mg,Tablet,551.29,89106,"Pfizer Pakistan Limited",14,Box
+"Norvasc V 10mg/160mg Tablet","Amlodipine Valsartan",Antihypertensives,10mg,Tablet,1157.70,89106,"Pfizer Pakistan Limited",30,Box
+"Norvasc V 5mg/160mg Tablet","Amlodipine Valsartan",Antihypertensives,5mg,Tablet,469.82,89105,"Pfizer Pakistan Limited",14,Box
+"Norvasc V 5mg/160mg Tablet","Amlodipine Valsartan",Antihypertensives,5mg,Tablet,986.61,89105,"Pfizer Pakistan Limited",30,Box
+"Norvasc V 5mg/80mg Tablet","Amlodipine Valsartan",Antihypertensives,5mg,Tablet,328.60,89104,"Pfizer Pakistan Limited",14,Box
+"Norvasc V 5mg/80mg Tablet","Amlodipine Valsartan",Antihypertensives,5mg,Tablet,690.06,89104,"Pfizer Pakistan Limited",30,Box
+"Co-Novatec 10/12.5mg Tablet","Lisinopril + Hydrochlorothiazide",Antihypertensives,12.5mg,Tablet,191.86,58052,"OBS Pakistan (Pvt.) Ltd.",14,Box
+"Co-Novatec 20mg+12.5mg Tablet","Lisinopril + Hydrochlorothiazide",Antihypertensives,20mg,Tablet,628.65,55575,"OBS Pakistan (Pvt.) Ltd.",30,Box
+"Co-Novatec 20mg+12.5mg Tablet","Lisinopril + Hydrochlorothiazide",Antihypertensives,20mg,Tablet,594.37,55575,"OBS Pakistan (Pvt.) Ltd.",28,Box
+"Novatec 10mg Tablet",Lisinopril,Antihypertensives,10mg,Tablet,522.10,12853,"OBS Pakistan (Pvt.) Ltd.",30,Box
+"Novatec 5mg Tablet",Lisinopril,Antihypertensives,5mg,Tablet,266.69,12852,"OBS Pakistan (Pvt.) Ltd.",30,Box
+"Novatec 20mg Tablet",Lisinopril,Antihypertensives,20mg,Tablet,174.79,58051,"OBS Pakistan (Pvt.) Ltd.",10,Box
+"Nuberol Fort Tablet","Paracetamol + Orphenadine Citrate","Analgesics / NSAIDs",Standard,Tablet,97.77,27196,"The Searle Company Limited",15,Box
+"Nuberol Fort Tablet","Paracetamol + Orphenadine Citrate","Analgesics / NSAIDs",Standard,Tablet,112.70,27196,"The Searle Company Limited",20,Box
+"Nuberol Fort Tablet","Paracetamol + Orphenadine Citrate","Analgesics / NSAIDs",Standard,Tablet,161.58,27196,"The Searle Company Limited",30,Box
+"Nuberol Fort Tablet","Paracetamol + Orphenadine Citrate","Analgesics / NSAIDs",Standard,Tablet,259.35,27196,"The Searle Company Limited",50,Box
+"Nuberol Fort Tablet","Paracetamol + Orphenadine Citrate","Analgesics / NSAIDs",Standard,Tablet,520.06,27196,"The Searle Company Limited",100,Box
+"Nuberol Plus","Paracetamol Orphenadrine Caffeine","Analgesics / NSAIDs",Standard,Medicine,302.36,36227,"The Searle Company Limited",100,Box
+"Nuberol She Tablet","Paracetamol Pamabrom","Analgesics / NSAIDs",Standard,Tablet,196.54,73516,"The Searle Company Limited",100,Box
+"Nuberol-P IV Infusion","Paracetamol --------m","Analgesics / NSAIDs",Standard,Infusion,110.10,74301,"Searl IV Solution (Pvt.) Ltd.,",100,Box
+"Zedrant Reduced Osmolarity ORS Sachet","Glucose Citrate Chloride Chloride","General Medicine",Standard,Sachet,307.90,102348,"Health Care Pharmaceuticals",20,Box
+"ZATRIK (Low Osmolarity ORS)","Chloride M + Trisodium Citrate M + Glucose M","General Medicine",Standard,Medicine,212.65,88203,"Tabros Pharma (Pvt) Ltd.",20,Box
+"OSMOLAR ORS","Chloride Chloride + Trisoiudm Citrate","General Medicine",Standard,Medicine,220.20,45416,"ATCO Laboratories Ltd.",20,Box
+"Normolyte Low Osmolarity","Lemon Chl + Trisodium Cit","General Medicine",Standard,Medicine,12.94,80782,"Nabiqasim industries (pvt) ltd.",1,Box
+"Normolyte Low Osmolarity","Lemon Chl + Trisodium Cit","General Medicine",Standard,Medicine,258.74,80782,"Nabiqasim industries (pvt) ltd.",20,Box
+"Normolyte Low Osmolarity","Orange Chl + Trisodium Cit","General Medicine",Standard,Medicine,12.94,80783,"Nabiqasim industries (pvt) ltd.",1,Box
+"Normolyte Low Osmolarity","Orange Chl + Trisodium Cit","General Medicine",Standard,Medicine,258.74,80783,"Nabiqasim industries (pvt) ltd.",20,Box
+"OSNATE D Suspension","Ossien Mineral Complex + Vit D","General Medicine",Standard,Suspension,207.37,70854,"AGP Limited",60,Box
+"OSNATE D Suspension","Ossein Mineral Complex + Vit D","General Medicine",Standard,Suspension,394.00,70854,"AGP Limited",120,Box
+"OSNATE D Tablet 830MG/400IU","Ossien Mineral Complex + Vit D","General Medicine",830MG,Tablet,333.27,55948,"AGP Limited",30,Box
+"Children's Panadol Drops",Paracetamol,"Analgesics / NSAIDs",Standard,Drops,45.37,101140,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"Children's Panadol Drops",Paracetamol,"Analgesics / NSAIDs",Standard,Drops,67.50,101140,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",30,Box
+"Children's Panadol Liquid",Paracetamol,"Analgesics / NSAIDs",Standard,Medicine,92.21,101139,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",120,Box
+"Children's Panadol Liquid",Paracetamol,"Analgesics / NSAIDs",Standard,Medicine,77.10,101139,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",100,Box
+"Panadol Extra Tablet","Paracetamol + Caffeine","Analgesics / NSAIDs",Standard,Tablet,182.47,101141,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",100,Box
+"Panadol Tablet",Paracetamol,"Analgesics / NSAIDs",Standard,Tablet,312.55,101138,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",200,Box
+"Panadol Forte Suspension",Paracetamol,"Analgesics / NSAIDs",Standard,Suspension,76.34,76453,"GlaxoSmithKline Pakistan Limited",90,Box
+"Panadol Extend Tablet",Paracetamol,"Analgesics / NSAIDs",Standard,Tablet,107.00,97070,"GlaxoSmithKline Pakistan Limited",20,Box
+"Panadol CF Tablet","Paracetamol + Pseudoephedrine + Chlorpheniramine","Analgesics / NSAIDs",Standard,Tablet,379.67,13113,"GlaxoSmithKline Pakistan Limited",100,Box
+"Panadol CF Day Caplets","Paracetamol + Phenylephrine","Analgesics / NSAIDs",Standard,Medicine,354.22,94797,"GlaxoSmithKline Pakistan Limited",100,Box
+"Panadol Forte Suspension",Paracetamol,"Analgesics / NSAIDs",Standard,Suspension,46.55,76453,"GlaxoSmithKline Pakistan Limited",60,Box
+"Panadol Expectorant Syrup","Guaifenesin + Phenylephrine + Triprolidine","General Medicine",Standard,Syrup,47.52,73487,"GlaxoSmithKline Pakistan Limited",90,Box
+"Ponstan Tablet","Mefenamic Acid","Analgesics / NSAIDs",Standard,Tablet,1073.40,138,"Pfizer Pakistan Limited",600,Box
+"Ponstan Flash Tablet","Mefenamic Acid","Analgesics / NSAIDs",Standard,Tablet,269.10,28760,"Pfizer Pakistan Limited",100,Box
+"Ponstan Suspension","Mefenamic Acid","Analgesics / NSAIDs",Standard,Suspension,50.19,5539,"Pfizer Pakistan Limited",60,Box
+"Ponstan Forte Tablet","Mefenamic Acid","Analgesics / NSAIDs",Standard,Tablet,602.11,6978,"Pfizer Pakistan Limited",200,Box
+"Risek Capsule 20mg","Enteric-coated Pellets Of Omeprazole Omeprazole",Gastrointestinal,20mg,Capsule,660.46,19364,"Getz Pharma (Pvt.) Limited",2,Box
+"Risek Capsule 40mg","Enteric-coated Pellets Of Omeprazole Omeprazole",Gastrointestinal,40mg,Capsule,1105.15,22109,"Getz Pharma (Pvt.) Limited",14,Box
+"Risek Insta Sachet 20mg + 1680mg","Omeprazole Bicarbonate",Gastrointestinal,20mg,Sachet,170.69,58547,"Getz Pharma (Pvt.) Limited",10,Box
+"Risek Insta Sachet 40mg + 1680mg","Omeprazole Bicarbonate",Gastrointestinal,40mg,Sachet,275.25,58548,"Getz Pharma (Pvt.) Limited",10,Box
+"Risek IV 40mg","Omeprazole Omeprazole",Gastrointestinal,40mg,Medicine,431.43,24170,"Getz Pharma (Pvt.) Limited",1,Box
+"Risek IV 40mg","Omeprazole Omeprazole",Gastrointestinal,40mg,Medicine,862.87,24170,"Getz Pharma (Pvt.) Limited",2,Box
+"Arthrotec Tablet","Diclofenic + Misoprostol","General Medicine",Standard,Tablet,433.27,23362,"Pfizer Pakistan Limited",20,Box
+"Rotec 50 mg Tablet","Diclofenac + Misoprostol","Analgesics / NSAIDs","50 mg",Tablet,332.22,53327,"The Searle Company Limited",20,Box
+"Rotec 75 mg Tablet","Diclofenac + Misoprostol","Analgesics / NSAIDs","75 mg",Tablet,345.23,58523,"The Searle Company Limited",20,Box
+"Azithrotech 250mg Capsule","Azithromycin Dehydrate",Antibiotics,250mg,Capsule,163.71,103607,"Derma Techno Pakistan",6,Box
+"Rithrotech 500mg Tablet",Clarithromycin,Antibiotics,500mg,Tablet,428.00,103608,"Derma Techno Pakistan",10,Box
+"Rithrotech 250mg Tablet",Clarithromycin,Antibiotics,250mg,Tablet,256.80,103609,"Derma Techno Pakistan",10,Box
+"Ciprotech 250mg Tablet",Ciprofloxacin,Antibiotics,250mg,Tablet,139.10,103611,"Derma Techno Pakistan",10,Box
+"Ciprotech 500mg Tablet",Ciprofloxacin,Antibiotics,500mg,Tablet,230.05,103612,"Derma Techno Pakistan",10,Box
+"PROTECT Tablet",Gliclazide,Antidiabetics,Standard,Tablet,138.13,20175,"Platinum Pharmaceuticals Pvt. Ltd",20,Box
+"VOREN MICROTECH CAPSULE 50MG",Diclofenac,"Analgesics / NSAIDs",50MG,CAPSULE,840.39,19492,"AsianContinental (Pvt.) Ltd.",100,Box
+"Rovista EZ Tablet 10mg + 10mg","Rosuvastatin Rosuvastatin Ezetimibe","Statins (Cholesterol)",10mg,Tablet,410.52,73718,"Getz Pharma (Pvt.) Limited",10,Box
+"Rovista EZ Tablet 20mg + 10mg","Rosuvastatin Rosuvastatin Ezetimibe","Statins (Cholesterol)",20mg,Tablet,594.90,73717,"Getz Pharma (Pvt.) Limited",10,Box
+"Rovista EZ Tablet 5mg + 10mg","Rosuvastatin Rosuvastatin Ezetimibe","Statins (Cholesterol)",5mg,Tablet,296.73,73716,"Getz Pharma (Pvt.) Limited",10,Box
+"Rovista Tablet 10mg",Rosuvastatin,"Statins (Cholesterol)",10mg,Tablet,282.97,44044,"Getz Pharma (Pvt.) Limited",10,Box
+"Rovista Tablet 20mg",Rosuvastatin,"Statins (Cholesterol)",20mg,Tablet,565.94,44045,"Getz Pharma (Pvt.) Limited",10,Box
+"Rovista Tablet 5mg",Rosuvastatin,"Statins (Cholesterol)",5mg,Tablet,169.78,44043,"Getz Pharma (Pvt.) Limited",10,Box
+"Sertrafoz Tablet 100mg",Sertraline,Psychotropic,100mg,Tablet,1138.50,101365,"Fozan Pharmaceutical Industries (Pvt.) Ltd.",20,Box
+"Sertrafoz Tablet 50mg",Sertraline,Psychotropic,50mg,Tablet,860.20,101366,"Fozan Pharmaceutical Industries (Pvt.) Ltd.",30,Box
+"Kasertine 50mg Tablet",Sertraline,Psychotropic,50mg,Tablet,923.34,89663,"Kanel Pharma",30,Box
+"Kasertine 100mg Tablet",Sertraline,Psychotropic,100mg,Tablet,1222.07,89664,"Kanel Pharma",20,Box
+"Obsertin 50mg Tablet",Sertraline,Psychotropic,50mg,Tablet,860.20,99201,"ARP (Pvt) Limited",30,Box
+"Obsertin 100mg Tablet",Sertraline,Psychotropic,100mg,Tablet,1138.50,99202,"ARP (Pvt) Limited",20,Box
+"Sert Tablet 100mg","Sertraline Sertraline",Psychotropic,100mg,Tablet,702.69,32480,"Barrett Hodgson Pakistan (Pvt) Ltd.",10,Box
+"Sert Tablet 50mg","Sertraline Sertraline",Psychotropic,50mg,Tablet,366.96,32479,"Barrett Hodgson Pakistan (Pvt) Ltd.",10,Box
+"Jadelle Sine Inserter Implants",Levonorgestril,"General Medicine",Standard,Medicine,1653.39,78102,"Bayer Pakistan (Pvt)Limited",1,Box
+"Losert-50 Tablet",Losartan,Antihypertensives,Standard,Tablet,280.23,46469,"Genome Pharmaceuticals (Pvt.) Ltd,",2,Box
+"Losert Plus Tablet","Losartan Hydrochlorothiazide",Antihypertensives,Standard,Tablet,398.72,46470,"Genome Pharmaceuticals (Pvt.) Ltd,",2,Box
+"Losert-25 Tablet",Losartan,Antihypertensives,Standard,Tablet,154.13,46471,"Genome Pharmaceuticals (Pvt.) Ltd,",2,Box
+"Lintex 100mg Tablet (Sertraline HCl)",Sertraline,Psychotropic,100mg,Tablet,1306.95,85804,"Wimits Pharmaceuticals Pvt. Ltd",2,Box
+"Lintex 50mg Tablet (Sertraline HCl)",Sertraline,Psychotropic,50mg,Tablet,987.48,96444,"Wimits Pharmaceuticals Pvt. Ltd",30,Box
+"Fedsert 50mg Tablet",Sertraline,Psychotropic,50mg,Tablet,748.00,101035,"Fedro Pharmaceutical Lab (Pvt) Ltd.",30,Box
+"Fedsert 100mg Tablet",Sertraline,Psychotropic,100mg,Tablet,990.00,101036,"Fedro Pharmaceutical Lab (Pvt) Ltd.",20,Box
+"Equasert 50mg Tablets",Sertraline,Psychotropic,50mg,Tablet,941.81,77755,"Bio-Labs (Pvt) Ltd.",3,Box
+"Equasert 100mg Tablets",Sertraline,Psychotropic,100mg,Tablet,1246.51,77756,"Bio-Labs (Pvt) Ltd.",20,Box
+"Equasert Tablets 100mg",Sertraline,Psychotropic,100mg,Tablet,1869.76,77756,"Bio-Labs (Pvt) Ltd.",30,Box
+"Sertazol Cream 2%","Sertazol Cream","General Medicine",Standard,Cream,255.28,92642,"Hudson Pharma (Pvt.) Limited",10,Box
+"Sitatin-P Tablet",Sitagliptin,Antidiabetics,Standard,Tablet,421.25,96748,"Gulf Pharmaceuticals",14,Box
+"Sitatin-P Tablet",Sitagliptin,Antidiabetics,Standard,Tablet,688.16,96746,"Gulf Pharmaceuticals",14,Box
+"Sitatin-P Tablet",Sitagliptin,Antidiabetics,Standard,Tablet,1168.86,96747,"Gulf Pharmaceuticals",14,Box
+"Inosita 100 mg Tablet",Sitagliptin,Antidiabetics,"100 mg",Tablet,5079.54,55476,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita 25 mg Tablet",Sitagliptin,Antidiabetics,"25 mg",Tablet,1825.42,55474,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita 50 mg Tablet",Sitagliptin,Antidiabetics,"50 mg",Tablet,3041.59,55475,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita Plus 50/1000 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,3102.98,55486,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita Plus 50/500 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,3072.29,55477,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita Plus 50/850 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,1347.22,83004,"Pharmevo (Pvt.) Ltd.",28,Box
+"Inosita Plus Tablet 50/850mg","Sitagliptin Metformin",Antidiabetics,850mg,Tablet,640.20,83004,"Pharmevo (Pvt.) Ltd.",14,Box
+"Inosita 100 mg Tablet",Sitagliptin,Antidiabetics,"100 mg",Tablet,3395.11,55476,"Pharmevo (Pvt.) Ltd.",1,Box
+"Inosita 50 mg Tablet",Sitagliptin,Antidiabetics,"50 mg",Tablet,2033.00,55475,"Pharmevo (Pvt.) Ltd.",1,Box
+"Inosita Plus 50/1000 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,2056.93,55486,"Pharmevo (Pvt.) Ltd.",1,Box
+"Inosita Plus 50/500 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,2036.77,55477,"Pharmevo (Pvt.) Ltd.",1,Box
+"Inosita Plus 50/850 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,599.22,83004,"Pharmevo (Pvt.) Ltd.",10,Box
+"Inosita Plus XR 50/500",Sitagliptin,Antidiabetics,Standard,Medicine,790.27,90993,"Pharmevo (Pvt.) Ltd.",14,Box
+"Inosita Plus XR 50/1000",Sitagliptin,Antidiabetics,Standard,Medicine,807.92,90991,"Pharmevo (Pvt.) Ltd.",14,Box
+"Inosita 25mg Tablet",Sitaglipti,"General Medicine",25mg,Tablet,814.71,55474,"Pharmevo (Pvt.) Ltd.",1,Box
+"Inosita Plus XR 100/1000",Sitagliptin,Antidiabetics,Standard,Medicine,1319.83,90992,"Pharmevo (Pvt.) Ltd.",14,Box
+"Alosita - Met 50mg/500mg Tablet","Sitagliptin Metformin",Antidiabetics,50mg,Tablet,715.47,77183,"Saffron Pharmaceuticals (Pvt.) Ltd.,",14,Box
+"Alosita - Met 50mg/500mg Tablet","Sitagliptin Metformin",Antidiabetics,50mg,Tablet,1452.41,77183,"Saffron Pharmaceuticals (Pvt.) Ltd.,",28,Box
+"Alosita - Met 50mg/1000mg Tablet","Sitagliptin Metformin",Antidiabetics,50mg,Tablet,858.57,77184,"Saffron Pharmaceuticals (Pvt.) Ltd.,",14,Box
+"Alosita - Met 50mg/1000mg Tablet","Sitagliptin Metformin",Antidiabetics,50mg,Tablet,1742.89,77184,"Saffron Pharmaceuticals (Pvt.) Ltd.,",28,Box
+"Alosita 50mg Tablet","Sitagliptin S",Antidiabetics,50mg,Tablet,1523.25,77186,"Saffron Pharmaceuticals (Pvt.) Ltd.,",14,Box
+"Alosita 100mg Tablet","Sitagliptin S",Antidiabetics,100mg,Tablet,2031.00,77187,"Saffron Pharmaceuticals (Pvt.) Ltd.,",14,Box
+"SITAGLU 25mg Tablet",Sitagliptin,Antidiabetics,25mg,Tablet,1140.59,55158,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU 50mg Tablet",Sitagliptin,Antidiabetics,50mg,Tablet,1900.99,55159,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU 100mg Tablet",Sitagliptin,Antidiabetics,100mg,Tablet,3174.66,55160,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU MET 50/500 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,1920.00,55161,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU-MET 50/850 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,790.27,88218,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU MET 50/1000 Tablet","Sitagliptin Metformin",Antidiabetics,Standard,Tablet,1939.01,55162,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU-MET XR 50/500 mg Tablet","Sitagliptin Metformin",Antidiabetics,"500 mg",Tablet,640.20,98817,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU-MET XR 100/1000 mg Tablet","Sitagliptin Metformin",Antidiabetics,"1000 mg",Tablet,1069.20,98818,"Hilton Pharma (Pvt) Ltd.",14,Box
+"SITAGLU-MET XR 50/1000 mg Tablet","Sitagliptin Metformin",Antidiabetics,"1000 mg",Tablet,654.50,98819,"Hilton Pharma (Pvt) Ltd.",14,Box
+"Karsita 50mg/500mg Tablet","Sitagliptin + Metformin",Antidiabetics,50mg,Tablet,498.35,90084,"Karsons Pharmaceuticals",10,Box
+"Karsita 50mg/500mg Tablet","Sitagliptin + Metformin",Antidiabetics,50mg,Tablet,697.69,90084,"Karsons Pharmaceuticals",14,Box
+"Karsita 50mg/500mg Tablet","Sitagliptin + Metformin",Antidiabetics,50mg,Tablet,1375.70,90084,"Karsons Pharmaceuticals",30,Box
+"Karsita 50mg/1000mg Table","Sitagliptin + Metformin",Antidiabetics,50mg,Medicine,522.96,90085,"Karsons Pharmaceuticals",10,Box
+"Karsita 50mg/1000mg Tablet","Sitagliptin + Metformin",Antidiabetics,50mg,Tablet,732.15,90085,"Karsons Pharmaceuticals",14,Box
+"Telsitan - H Tablet","Telmisartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,831.39,76233,"Macter International Limited",14,Box
+"Telsitan - H Tablet","Telmisartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,837.08,57758,"Macter International Limited",28,Box
+"Telsitan - H Tablet","Telmisartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,838.50,76234,"Macter International Limited",14,Box
+"Telsitan - H Tablet","Telmisartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,1577.51,76233,"Macter International Limited",28,Box
+"Telsitan - H Tablet","Telmisartan + Hydrochlorothiazide",Antihypertensives,Standard,Tablet,1584.62,76234,"Macter International Limited",28,Box
+"Telsitan Tablet",Telmisartan,"General Medicine",Standard,Tablet,359.94,44215,"Macter International Limited",20,Box
+"SITA-MET XR 50/500","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,564.87,93176,"CCL Pharmaceutical Pvt. Ltd.",10,Box
+"SITA-MET XR 50/500","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,790.27,93176,"CCL Pharmaceutical Pvt. Ltd.",14,Box
+"SITA-MET XR 100/1000","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,942.35,93177,"CCL Pharmaceutical Pvt. Ltd.",10,Box
+"SITA-MET XR 100/1000","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,1319.83,93177,"CCL Pharmaceutical Pvt. Ltd.",14,Box
+"SITA-MET XR 50/1000","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,577.09,93178,"CCL Pharmaceutical Pvt. Ltd.",10,Box
+"SITA-MET XR 50/1000","Sitagliptin + Metformin",Antidiabetics,Standard,Medicine,807.92,93178,"CCL Pharmaceutical Pvt. Ltd.",14,Box
+"Spasfon Tab","Phloroglucinol + Trimethylphloroglucinol 80","General Medicine",Standard,Medicine,631.88,18529,"Himont Pharmaceuticals, (Pvt), Ltd.",30,Box
+"Spasfon Inj","Hydrated Phloroglucinol + Trimethylphloroglucinol 40","General Medicine",Standard,Medicine,626.82,18530,"Himont Pharmaceuticals, (Pvt), Ltd.",6,Box
+"Thyroxine Tablet",Thyroxine,"General Medicine",Standard,Tablet,151.18,374,"GlaxoSmithKline Pakistan Ltd.",100,Box
+"Thyroxine Tablet (50 mcg)",Thyroxine,"General Medicine","50 mcg",Tablet,131.76,38577,"Glitz Pharma",10,Box
+"CO-VALTEC 160/25MG Tablet","Valsartan + Hydrochlorothiazide",Antihypertensives,25MG,Tablet,808.05,39771,"Tabros Pharma (Pvt) Ltd.",28,Box
+"CO-VALTEC 160/25MG Tablet","Valsartan + Hydrochlorothiazide",Antihypertensives,25MG,Tablet,412.26,39771,"Tabros Pharma (Pvt) Ltd.",14,Box
+"CO-VALTEC 80/12.5MG Tablet","Valsartan + Hydrochlorothiazide",Antihypertensives,12.5MG,Tablet,485.71,39770,"Tabros Pharma (Pvt) Ltd.",28,Box
+"CO-VALTEC 160/12.5MG Tablet","Valsartan + Hydrochlorothiazide",Antihypertensives,12.5MG,Tablet,771.55,58688,"Tabros Pharma (Pvt) Ltd.",28,Box
+"CO-VALTEC 160/12.5MG Tablet","Valsartan + Hydrochlorothiazide",Antihypertensives,12.5MG,Tablet,388.32,58688,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC 160 MG Tablet",Valsartan,Antihypertensives,"160 MG",Tablet,750.50,39773,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC 160 MG Tablet",Valsartan,Antihypertensives,"160 MG",Tablet,382.91,39773,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC 40MG Tablet",Valsartan,Antihypertensives,40MG,Tablet,268.80,55899,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC 40MG Tablet",Valsartan,Antihypertensives,40MG,Tablet,137.14,55899,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC 80 MG Tablet",Valsartan,Antihypertensives,"80 MG",Tablet,458.13,39772,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC 80 MG Tablet",Valsartan,Antihypertensives,"80 MG",Tablet,229.47,39772,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC 320MG Tablet",Valsartan,Antihypertensives,320MG,Tablet,1276.37,79922,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AM 5/160MG Tablet","Amlodipine + Valsartan",Antihypertensives,160MG,Tablet,460.14,55894,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC AM 5/160MG Tablet","Amlodipine + Valsartan",Antihypertensives,160MG,Tablet,901.87,55894,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AM 10/160MG Tablet","Amlodipine + Valsartan",Antihypertensives,160MG,Tablet,539.93,55895,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC AM 10/160MG Tablet","Amlodipine + Valsartan",Antihypertensives,160MG,Tablet,1079.87,55895,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AM 5/80MG Tablet","Amlodipine + Valsartan",Antihypertensives,80MG,Tablet,321.83,55896,"Tabros Pharma (Pvt) Ltd.",14,Box
+"VALTEC AM 5/80MG Tablet","Amlodipine + Valsartan",Antihypertensives,80MG,Tablet,630.78,55896,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AMH Tablet","Amlodipine + Valsartan",Antihypertensives,Standard,Tablet,,76178,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AMH Tablet","Amlodipine + Valsartan",Antihypertensives,Standard,Tablet,,76179,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AMH Tablet","Amlodipine + Valsartan",Antihypertensives,Standard,Tablet,,76180,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AMH Tablet","Amlodipine + Valsartan",Antihypertensives,Standard,Tablet,,76181,"Tabros Pharma (Pvt) Ltd.",28,Box
+"VALTEC AMH Tablet","Amlodipine + Valsartan",Antihypertensives,Standard,Tablet,,76016,"Tabros Pharma (Pvt) Ltd.",28,Box
+"Ventolin Evohaler","Salbutamol Sulphate",Respiratory,Standard,Medicine,275.25,41195,"GlaxoSmithKline Pakistan Ltd.",200,Box
+"Ventolin Injection0.5mg/ml","Salbutamol + Ml",Respiratory,0.5mg,Injection,130.40,89274,"GlaxoSmithKline Pakistan Ltd.",5,Box
+"Ventolin respirator Solution","Salbutamol W + V",Respiratory,Standard,Medicine,48.17,13350,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Ventolin expectorant","Salbutamol + Guaiphenesin",Respiratory,Standard,Medicine,29.87,6226,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Ventolin expectorant","Salbutamol + Guaiphenesin",Respiratory,Standard,Medicine,57.44,6226,"GlaxoSmithKline Pakistan Ltd.",120,Box
+"Ventolin Syrup",Salbutamol,Respiratory,Standard,Syrup,41.12,287,"GlaxoSmithKline Pakistan Ltd.",60,Box
+"Ventolin Syrup",Salbutamol,Respiratory,Standard,Syrup,77.53,287,"GlaxoSmithKline Pakistan Ltd.",120,Box
+"Ventolin SR. Tablet 4mg",Salbutamol,Respiratory,4mg,Tablet,238.21,17692,"GlaxoSmithKline Pakistan Ltd.",100,Box
+"Ventolin SR. Tablet 8mg",Salbutamol,Respiratory,8mg,Tablet,62.27,10807,"GlaxoSmithKline Pakistan Ltd.",20,Box
+"Ventolin tab 2mg",Salbutamol,Respiratory,2mg,Medicine,145.53,286,"GlaxoSmithKline Pakistan Ltd.",100,Box
+"Ventolin tab 4mg",Salbutamol,Respiratory,4mg,Medicine,209.21,1628,"GlaxoSmithKline Pakistan Ltd.",120,Box
+"Ventolin tab 4mg",Salbutamol,Respiratory,4mg,Medicine,173.80,1628,"GlaxoSmithKline Pakistan Ltd.",100,Box
+"Voltral EmulGel 1%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,151.85,83991,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",20,Box
+"Voltral EmulGel 1%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,349.78,83991,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",50,Box
+"Voltral EmulGel 1%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,83.51,83991,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",10,Box
+"Voltral EmulGel 2%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,316.38,89372,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",30,Box
+"Voltral EmulGel 2%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,525.49,89372,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",50,Box
+"Voltral EmulGel 2%","Diclofenac Diethylamine + Gm","Analgesics / NSAIDs",Standard,Gel,420.93,89372,"GlaxoSmithKline Consumer Healthcare Pakistan Limited",40,Box
